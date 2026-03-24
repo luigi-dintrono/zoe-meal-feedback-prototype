@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="585" viewBox="0 0 780 585">
+  <rect width="780" height="585" fill="#F0E8DA"/>
+  <circle cx="390" cy="292" r="200" fill="#FBF7F0" stroke="#D9CFC0" stroke-width="3"/>
+  <!-- Bowl base -->
+  <ellipse cx="390" cy="320" rx="170" ry="40" fill="#E8F4F0"/>
+  <!-- Greens -->
+  <ellipse cx="340" cy="270" rx="60" ry="35" fill="#5B9E8F" opacity="0.7"/>
+  <ellipse cx="420" cy="260" rx="50" ry="30" fill="#5B9E8F" opacity="0.5"/>
+  <!-- Protein -->
+  <ellipse cx="400" cy="300" rx="55" ry="25" fill="#D9CFC0"/>
+  <!-- Avocado -->
+  <ellipse cx="330" cy="310" rx="35" ry="20" fill="#7BA7C4" opacity="0.6"/>
+  <!-- Rice/grain -->
+  <ellipse cx="450" cy="300" rx="40" ry="25" fill="#F0E8DA" stroke="#D9CFC0" stroke-width="1"/>
+  <!-- Seeds -->
+  <circle cx="370" cy="280" r="4" fill="#8A8078" opacity="0.6"/>
+  <circle cx="385" cy="275" r="3" fill="#8A8078" opacity="0.6"/>
+  <circle cx="400" cy="282" r="4" fill="#8A8078" opacity="0.5"/>
+  <circle cx="360" cy="290" r="3" fill="#8A8078" opacity="0.5"/>
+</svg>
