@@ -2,12 +2,14 @@
 
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
-import DimensionCard from '@/components/DimensionCard';
+import DimensionDetail from '@/components/DimensionDetail';
 import Button from '@/components/Button';
+import { useFeedback } from '@/context/FeedbackContext';
 import { mockMeal } from '@/data/mockData';
 
 export default function MealCapturePage() {
   const router = useRouter();
+  const { expandedDimensions, toggleDimension } = useFeedback();
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -29,10 +31,6 @@ export default function MealCapturePage() {
             priority
             unoptimized
           />
-          {/* Fallback gradient if no image */}
-          <div className="absolute inset-0 bg-gradient-to-br from-zoe-sand via-zoe-cream to-zoe-sand-dark flex items-center justify-center -z-10">
-            <span className="text-4xl">🥗</span>
-          </div>
         </div>
       </div>
 
@@ -47,22 +45,33 @@ export default function MealCapturePage() {
         </p>
       </div>
 
-      {/* Three Dimension Cards */}
+      {/* Dimension Accordions */}
       <div className="px-5 pt-5">
-        <div className="flex gap-3">
+        <p className="text-sm text-zoe-warm-gray leading-relaxed mb-3">
+          Here&apos;s how we assessed your meal across three key dimensions.
+        </p>
+        <div className="space-y-3">
           {mockMeal.dimensions.map((dim) => (
-            <DimensionCard key={dim.id} dimension={dim} />
+            <DimensionDetail
+              key={dim.id}
+              dimension={dim}
+              isOpen={expandedDimensions.includes(dim.id)}
+              onToggle={() => toggleDimension(dim.id)}
+            />
           ))}
         </div>
+        <button className="mt-4 text-sm text-zoe-teal font-medium underline underline-offset-2 cursor-pointer">
+          Learn more about how we assess meals
+        </button>
       </div>
 
       {/* Spacer */}
       <div className="flex-1" />
 
       {/* CTA */}
-      <div className="px-5 pb-8 pt-6 space-y-3">
-        <Button onClick={() => router.push('/meal-feedback/why')}>
-          Why these ratings?
+      <div className="px-5 pb-8 pt-6">
+        <Button onClick={() => router.push('/meal-feedback/check-in')}>
+          Continue
         </Button>
       </div>
     </div>

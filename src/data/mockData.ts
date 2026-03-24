@@ -36,7 +36,7 @@ export interface GuidanceCard {
 export const mockMeal: MealData = {
   id: 'meal-001',
   name: 'Chicken & Avocado Bowl',
-  imageUrl: '/images/meal-placeholder.svg',
+  imageUrl: '/images/meal-photo.jpg',
   timestamp: 'Today, 12:45 PM',
   mealType: 'lunch',
   dimensions: [
